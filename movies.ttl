@@ -1,0 +1,78 @@
+@prefix ex: <http://example.org/movies#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Movie1 a ex:Movie ;
+    rdfs:label "Toy Story (1995)" ;
+    ex:hasGenre ex:Adventure,
+        ex:Animation,
+        ex:Children,
+        ex:Comedy,
+        ex:Fantasy .
+
+ex:Movie10 a ex:Movie ;
+    rdfs:label "GoldenEye (1995)" ;
+    ex:hasGenre ex:Action,
+        ex:Adventure,
+        ex:Thriller .
+
+ex:Movie2 a ex:Movie ;
+    rdfs:label "Jumanji (1995)" ;
+    ex:hasGenre ex:Adventure,
+        ex:Children,
+        ex:Fantasy .
+
+ex:Movie3 a ex:Movie ;
+    rdfs:label "Grumpier Old Men (1995)" ;
+    ex:hasGenre ex:Comedy,
+        ex:Romance .
+
+ex:Movie4 a ex:Movie ;
+    rdfs:label "Waiting to Exhale (1995)" ;
+    ex:hasGenre ex:Comedy,
+        ex:Drama,
+        ex:Romance .
+
+ex:Movie5 a ex:Movie ;
+    rdfs:label "Father of the Bride Part II (1995)" ;
+    ex:hasGenre ex:Comedy .
+
+ex:Movie6 a ex:Movie ;
+    rdfs:label "Heat (1995)" ;
+    ex:hasGenre ex:Action,
+        ex:Crime,
+        ex:Thriller .
+
+ex:Movie7 a ex:Movie ;
+    rdfs:label "Sabrina (1995)" ;
+    ex:hasGenre ex:Comedy,
+        ex:Romance .
+
+ex:Movie8 a ex:Movie ;
+    rdfs:label "Tom and Huck (1995)" ;
+    ex:hasGenre ex:Adventure,
+        ex:Children .
+
+ex:Movie9 a ex:Movie ;
+    rdfs:label "Sudden Death (1995)" ;
+    ex:hasGenre ex:Action .
+
+ex:Animation a ex:Genre .
+
+ex:Crime a ex:Genre .
+
+ex:Drama a ex:Genre .
+
+ex:Fantasy a ex:Genre .
+
+ex:Thriller a ex:Genre .
+
+ex:Action a ex:Genre .
+
+ex:Children a ex:Genre .
+
+ex:Romance a ex:Genre .
+
+ex:Adventure a ex:Genre .
+
+ex:Comedy a ex:Genre .
+
